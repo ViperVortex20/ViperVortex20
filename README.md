@@ -1,16 +1,23 @@
-## Hi there 👋
+# Good evening, I'm ViperVortex20 🧪
 
-<!--
-**ViperVortex20/ViperVortex20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Curiosity-driven developer. Product engineer.
 
-Here are some ideas to get you started:
+**Tech I use:** `C++ & Python` · `Swift & iOS` · `TypeScript, React & Node.js` · `Haskell` · `Rust & Linux` · `Zig`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Right now
+
+- 🔨 Building an open-source library
+- 🧪 Exploring side projects
+- 📚 Learning Go and Go
+
+### Off-screen
+
+- Loves meditation and calligraphy
+- Trying to keep the plants alive
+
+### Who am I
+
+- 💬 Ask me about Python
+- 🎯 Interested in performance and CSS
+- 📍 Based in Tel Aviv, Israel
+- 🔭 Currently building a tiny web service
